@@ -1,0 +1,47 @@
+{
+ "sku": "CAIN-A75-048",
+ "product": "Agent Checkout Mandate Review",
+ "status": "DELIVERABLE",
+ "evidence_class": "LIVE",
+ "parent_bundle": "agentic-75-products-2026-11-12",
+ "parent_bundle_seal": null,
+ "parent_bundle_note": "The Agentic-75 bundle predates the current OMEGA seal scheme and is not in the public seal index; the evidence here is the signed sample, not a sealed corpus bundle.",
+ "sample_verifier": {
+  "exit": 0,
+  "out": "VERDICT: VERIFIED (CAIN-A75-048, 1 record(s), verdicts ['SOUND'])\n",
+  "argv": [
+   "verify_offline.py",
+   "run.json",
+   "--pinned-key",
+   "<public_key.txt>"
+  ]
+ },
+ "files": [
+  {
+   "file": "sample/signed-sample/manifest.json",
+   "sha256": "7979f75574678002968430c0794456331ba4bf6df67fa41bc29bae61a77fe32b",
+   "bytes": 557
+  },
+  {
+   "file": "sample/signed-sample/public_key.txt",
+   "sha256": "f397b4ac310182d930d102540407ba57c994481d251e5e4dcebc6bd4459b5dbe",
+   "bytes": 45
+  },
+  {
+   "file": "sample/signed-sample/report.md",
+   "sha256": "c0e9bf69e02dd8b912de45a7af05c9a89c7b372152219ee7834c9f1126ff20b4",
+   "bytes": 1276
+  },
+  {
+   "file": "sample/signed-sample/run.json",
+   "sha256": "b195b438919ec81f86e9a75a33ee61dbe9135d23bb91f10c12867a7b8af98bb1",
+   "bytes": 13330
+  },
+  {
+   "file": "sample/signed-sample/verify_offline.py",
+   "sha256": "586d719f9bbe8a5baa79ce347dccd3b3607bea2bc0c922b69885beaffe0e5a92",
+   "bytes": 15898
+  }
+ ],
+ "verify_command": "cd sample/signed-sample && python3 -I verify_offline.py run.json --pinned-key $(cat public_key.txt)"
+}
